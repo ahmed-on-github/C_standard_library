@@ -1,0 +1,2 @@
+Hi $. Thi$ file i$ u$ed to count the number of 
+'$' $ign$ in it. 
